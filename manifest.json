@@ -1,0 +1,27 @@
+{
+  "name": "カエリノイチギョウ｜一行日記と先生の返事",
+  "short_name": "カエリノイチギョウ",
+  "description": "子ども（教室の1台・帰りの会や下校前）：名前をタップ → きのうの先生の返事を読む → 今日の「お題」（例：今日いちばん楽しかったこと）を見て一行（60字まで）＋気分（5つの顔）→ 次の人へ。先生（PINで開く）：今日の一行が並び、スタンプ",
+  "id": "/kaeri-ichigyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
